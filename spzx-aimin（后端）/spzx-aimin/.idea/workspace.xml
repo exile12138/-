@@ -1,0 +1,588 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="2506ae02-e0e8-4f85-a44f-3b2b28ef74fd" name="更改" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Enum" />
+        <option value="AnnotationType" />
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="GoLibraries">
+    <option name="indexEntireGoPath" value="true" />
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="jar://$PROJECT_DIR$/../../../../Program Files/Java/jdk-17/lib/src.zip!/java.base/java/security/SecureRandom.java" root0="SKIP_INSPECTION" />
+    <setting file="jar://$PROJECT_DIR$/../../../../Program Files/Java/jdk-17/lib/src.zip!/java.base/java/util/Random.java" root0="SKIP_INSPECTION" />
+    <setting file="jar://$PROJECT_DIR$/../../../../Program Files/Java/jdk-17/lib/src.zip!/java.base/java/util/UUID.java" root0="SKIP_INSPECTION" />
+  </component>
+  <component name="KubernetesApiPersistence">{}</component>
+  <component name="KubernetesApiProvider">{
+  &quot;isMigrated&quot;: true
+}</component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="customMavenHome" value="C:\Users\yi'y'y'y's'j'j'j'e'j\Desktop\apache-maven-3.6.1" />
+        <option name="localRepository" value="C:\Users\yi'y'y'y's'j'j'j'e'j\Desktop\apache-maven-3.6.1\mvn_repo" />
+        <option name="mavenHomeTypeForPersistence" value="CUSTOM" />
+        <option name="useMavenConfig" value="false" />
+        <option name="userSettingsFile" value="C:\Users\yi'y'y'y's'j'j'j'e'j\Desktop\apache-maven-3.6.1\conf\settings.xml" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="2biJoVHTYUbZFgayheYc8OaSSzZ" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Downloaded.Files.Path.Enabled&quot;: &quot;false&quot;,
+    &quot;JUnit.BigFileTest.mergeChunk.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.BigFileTest.testChunk.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.FileChunkingWithThreads.testChunk.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.FileMerge.mergeChunk.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.FileMerge.test.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.MinioExample.testMinio.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.MinioTest.GetBucketPolicy.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MinioTest.createBucket.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.MinioTest.createFolder.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.MinioTest.deleteBucket.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MinioTest.isHaveFile.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MinioTest.objectCount_and_totalSize.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MinioTest.removeFile.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MinioTest.removeFolder.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MinioTest.t.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MinioTest.uploadFile.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RedisTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RedisTest.test2.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.downloadFile.downFile.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.test123.search.executor&quot;: &quot;Run&quot;,
+    &quot;Repository.Attach.Annotations&quot;: &quot;false&quot;,
+    &quot;Repository.Attach.JavaDocs&quot;: &quot;false&quot;,
+    &quot;Repository.Attach.Sources&quot;: &quot;false&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.go.formatter.settings.were.checked&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.go.migrated.go.modules.settings&quot;: &quot;true&quot;,
+    &quot;Spring Boot.DeptApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.FileApplication (1).executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.FileApplication (2).executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.FileApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.GatewayApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.GatwayApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.LoginApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.ManagerApplication (1).executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.ManagerApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.MenuApplication.executor&quot;: &quot;Run&quot;,
+    &quot;go.import.settings.migrated&quot;: &quot;true&quot;,
+    &quot;jdk.selected.JAVA_MODULE&quot;: &quot;17&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/yi'y'y'y's'j'j'j'e'j/IdeaProjects/spzx-aimin&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;库&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.4045977&quot;,
+    &quot;run.configurations.included.in.services&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;C:\\Program Files\\JetBrains\\IntelliJ IDEA 2023.3.2\\plugins\\javascript-impl\\jsLanguageServicesImpl\\external&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  },
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;mysql&quot;
+    ]
+  }
+}</component>
+  <component name="ReactorSettings">
+    <option name="notificationShown" value="true" />
+  </component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\yi'y'y'y's'j'j'j'e'j\IdeaProjects\spzx-aimin\ygs-dept\src\main\resources\mapper" />
+      <recent name="C:\Users\yi'y'y'y's'j'j'j'e'j\IdeaProjects\spzx-aimin\ygs-login\src\main\resources\mapper" />
+      <recent name="C:\Users\yi'y'y'y's'j'j'j'e'j\IdeaProjects\spzx-aimin\spzx-menu\src\main\java\com\atguigu\spzx\menu" />
+      <recent name="C:\Users\yi'y'y'y's'j'j'j'e'j\IdeaProjects\spzx-aimin\spzx-file\src\main\resources" />
+      <recent name="C:\Users\yi'y'y'y's'j'j'j'e'j\IdeaProjects\spzx-aimin\spzx-dept\src\main\resources" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="com.atguigu.spzx.dept.service.Impl" />
+      <recent name="com.atguigu.spzx.dept.mapper" />
+      <recent name="com.atguigu.spzx.login.service.Impl" />
+      <recent name="com.atguigu.spzx.login.mapper" />
+      <recent name="com.atguigu.spzx.login.config" />
+    </key>
+  </component>
+  <component name="RunDashboard">
+    <option name="configurationTypes">
+      <set>
+        <option value="MicronautRunConfigurationType" />
+        <option value="QuarkusRunConfigurationType" />
+        <option value="SpringBootApplicationConfigurationType" />
+      </set>
+    </option>
+  </component>
+  <component name="RunManager" selected="Spring Boot.FileApplication">
+    <configuration name="DeptApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <module name="ygs-dept" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.atguigu.spzx.dept.DeptApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.atguigu.spzx.dept.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="FileApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <module name="ygs-file" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.atguigu.spzx.file.FileApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.atguigu.spzx.file.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="GatewayApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="gateway" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.atguigu.spzx.gateway.GatewayApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="LoginApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <module name="ygs-login" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.atguigu.spzx.login.LoginApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.atguigu.spzx.login.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ManagerApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <module name="ygs-manager" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.atguigu.spzx.manager.ManagerApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.atguigu.spzx.manager.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MenuApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <module name="ygs-menu" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.atguigu.spzx.menu.MenuApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.atguigu.spzx.menu.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <list>
+      <item itemvalue="Spring Boot.GatewayApplication" />
+      <item itemvalue="Spring Boot.ManagerApplication" />
+      <item itemvalue="Spring Boot.DeptApplication" />
+      <item itemvalue="Spring Boot.FileApplication" />
+      <item itemvalue="Spring Boot.LoginApplication" />
+      <item itemvalue="Spring Boot.MenuApplication" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Spring Boot.ManagerApplication" />
+        <item itemvalue="Spring Boot.MenuApplication" />
+        <item itemvalue="Spring Boot.LoginApplication" />
+        <item itemvalue="Spring Boot.FileApplication" />
+        <item itemvalue="Spring Boot.DeptApplication" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9f38398b9061-18abd8497189-intellij.indexing.shared.core-IU-241.14494.240" />
+        <option value="bundled-js-predefined-1d06a55b98c1-74d2a5396914-JavaScript-IU-241.14494.240" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="应用程序级" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="2506ae02-e0e8-4f85-a44f-3b2b28ef74fd" name="更改" comment="" />
+      <created>1706692142416</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1706692142416</updated>
+      <workItem from="1706692143456" duration="631000" />
+      <workItem from="1706768502481" duration="1541000" />
+      <workItem from="1706924658390" duration="105000" />
+      <workItem from="1706928067777" duration="888000" />
+      <workItem from="1706928962854" duration="7610000" />
+      <workItem from="1706953060172" duration="4158000" />
+      <workItem from="1706960279440" duration="1914000" />
+      <workItem from="1707009501740" duration="57000" />
+      <workItem from="1707009963665" duration="4234000" />
+      <workItem from="1707014215620" duration="2000" />
+      <workItem from="1707019658398" duration="16000" />
+      <workItem from="1707049454297" duration="684000" />
+      <workItem from="1707095421828" duration="5112000" />
+      <workItem from="1707105198130" duration="13308000" />
+      <workItem from="1707185393848" duration="4483000" />
+      <workItem from="1707198498753" duration="4643000" />
+      <workItem from="1707206692939" duration="10475000" />
+      <workItem from="1707224901983" duration="1288000" />
+      <workItem from="1707272863334" duration="2870000" />
+      <workItem from="1707281580375" duration="8692000" />
+      <workItem from="1707291039856" duration="169000" />
+      <workItem from="1707292645049" duration="633000" />
+      <workItem from="1707293467056" duration="7895000" />
+      <workItem from="1707304479990" duration="1780000" />
+      <workItem from="1707307769350" duration="1701000" />
+      <workItem from="1707310472040" duration="493000" />
+      <workItem from="1707356297019" duration="15353000" />
+      <workItem from="1707375551759" duration="238000" />
+      <workItem from="1707376134949" duration="2999000" />
+      <workItem from="1707379787819" duration="8431000" />
+      <workItem from="1707441235793" duration="1046000" />
+      <workItem from="1707443071544" duration="2892000" />
+      <workItem from="1707479383723" duration="20000" />
+      <workItem from="1707634168206" duration="635000" />
+      <workItem from="1707650037815" duration="4273000" />
+      <workItem from="1707714889000" duration="673000" />
+      <workItem from="1707715573585" duration="11554000" />
+      <workItem from="1707793382981" duration="834000" />
+      <workItem from="1707797526560" duration="9693000" />
+      <workItem from="1707871484222" duration="3598000" />
+      <workItem from="1707889569927" duration="1764000" />
+      <workItem from="1707891344369" duration="76000" />
+      <workItem from="1707891427312" duration="5475000" />
+      <workItem from="1707962001271" duration="7733000" />
+      <workItem from="1707976083037" duration="7000000" />
+      <workItem from="1707998537672" duration="201000" />
+      <workItem from="1708050178786" duration="2874000" />
+      <workItem from="1708059261956" duration="1706000" />
+      <workItem from="1708138924549" duration="586000" />
+      <workItem from="1708144696095" duration="542000" />
+      <workItem from="1708220030154" duration="3838000" />
+      <workItem from="1708240389338" duration="5983000" />
+      <workItem from="1708246469299" duration="1312000" />
+      <workItem from="1708257084845" duration="12000" />
+      <workItem from="1708259838870" duration="19000" />
+      <workItem from="1708263854685" duration="769000" />
+      <workItem from="1708332350639" duration="2756000" />
+      <workItem from="1708344952238" duration="1884000" />
+      <workItem from="1708391659569" duration="4006000" />
+      <workItem from="1708396424751" duration="2944000" />
+      <workItem from="1708412301174" duration="2261000" />
+      <workItem from="1708419404298" duration="736000" />
+      <workItem from="1708477972622" duration="1203000" />
+      <workItem from="1708479185835" duration="1638000" />
+      <workItem from="1708480836366" duration="325000" />
+      <workItem from="1708491183962" duration="529000" />
+      <workItem from="1708491722372" duration="281000" />
+      <workItem from="1708492009809" duration="413000" />
+      <workItem from="1708497250194" duration="66000" />
+      <workItem from="1708497320707" duration="459000" />
+      <workItem from="1708584498067" duration="377000" />
+      <workItem from="1708589211696" duration="368000" />
+      <workItem from="1708589587653" duration="664000" />
+      <workItem from="1708590262197" duration="546000" />
+      <workItem from="1708590882846" duration="5028000" />
+      <workItem from="1708657171835" duration="1241000" />
+      <workItem from="1708658955342" duration="586000" />
+      <workItem from="1709000881838" duration="185000" />
+      <workItem from="1709001103980" duration="2179000" />
+      <workItem from="1709010206977" duration="801000" />
+      <workItem from="1709017780859" duration="4380000" />
+      <workItem from="1709028391330" duration="324000" />
+      <workItem from="1709029263165" duration="166000" />
+      <workItem from="1709098889194" duration="909000" />
+      <workItem from="1709103762173" duration="9000" />
+      <workItem from="1709115830852" duration="2912000" />
+      <workItem from="1709119465051" duration="1755000" />
+      <workItem from="1709129746382" duration="1329000" />
+      <workItem from="1709131299786" duration="24000" />
+      <workItem from="1709186033378" duration="3371000" />
+      <workItem from="1709203596542" duration="1856000" />
+      <workItem from="1709208631847" duration="18000" />
+      <workItem from="1709274519725" duration="4208000" />
+      <workItem from="1709362302383" duration="2205000" />
+      <workItem from="1709364673129" duration="529000" />
+      <workItem from="1709365716649" duration="654000" />
+      <workItem from="1709366561979" duration="302000" />
+      <workItem from="1709367998394" duration="527000" />
+      <workItem from="1709459550995" duration="382000" />
+      <workItem from="1709461496715" duration="767000" />
+      <workItem from="1709464624405" duration="123000" />
+      <workItem from="1709536562913" duration="1853000" />
+      <workItem from="1709539015971" duration="387000" />
+      <workItem from="1709553874752" duration="1514000" />
+      <workItem from="1709556775188" duration="285000" />
+      <workItem from="1709558781586" duration="1380000" />
+      <workItem from="1709560451264" duration="273000" />
+      <workItem from="1709561596266" duration="551000" />
+      <workItem from="1709599395834" duration="1084000" />
+      <workItem from="1709633312014" duration="461000" />
+      <workItem from="1709635941767" duration="88000" />
+      <workItem from="1709637731714" duration="303000" />
+      <workItem from="1709639490953" duration="360000" />
+      <workItem from="1709639900613" duration="273000" />
+      <workItem from="1709640185015" duration="957000" />
+      <workItem from="1709641861111" duration="1279000" />
+      <workItem from="1709720529959" duration="818000" />
+      <workItem from="1709723403824" duration="143000" />
+      <workItem from="1709725181253" duration="314000" />
+      <workItem from="1709815037970" duration="4000" />
+      <workItem from="1709815932680" duration="236000" />
+      <workItem from="1709816294703" duration="247000" />
+      <workItem from="1709898333403" duration="179000" />
+      <workItem from="1709898555374" duration="100000" />
+      <workItem from="1709898851426" duration="916000" />
+      <workItem from="1709901151256" duration="160000" />
+      <workItem from="1709904164792" duration="657000" />
+      <workItem from="1710502313459" duration="59000" />
+      <workItem from="1710502408602" duration="12000" />
+      <workItem from="1710507472287" duration="47000" />
+      <workItem from="1710591000937" duration="4000" />
+      <workItem from="1710768293046" duration="604000" />
+      <workItem from="1710838434832" duration="56000" />
+      <workItem from="1710911904767" duration="3444000" />
+      <workItem from="1710931182988" duration="784000" />
+      <workItem from="1711170234096" duration="347000" />
+      <workItem from="1711170644407" duration="832000" />
+      <workItem from="1711932466445" duration="9261000" />
+      <workItem from="1712018279206" duration="713000" />
+      <workItem from="1712019363474" duration="3411000" />
+      <workItem from="1712023165361" duration="742000" />
+      <workItem from="1712023941364" duration="304000" />
+      <workItem from="1712040104225" duration="4702000" />
+      <workItem from="1712046398647" duration="2913000" />
+      <workItem from="1712062424574" duration="5507000" />
+      <workItem from="1712125796229" duration="5182000" />
+      <workItem from="1712190805162" duration="17472000" />
+      <workItem from="1712313388815" duration="948000" />
+      <workItem from="1712314391762" duration="184000" />
+      <workItem from="1712314583118" duration="2018000" />
+      <workItem from="1712317646116" duration="3020000" />
+      <workItem from="1712364357061" duration="4254000" />
+      <workItem from="1712390582899" duration="85000" />
+      <workItem from="1712391592273" duration="4474000" />
+      <workItem from="1712455107257" duration="2348000" />
+      <workItem from="1712479781861" duration="616000" />
+      <workItem from="1712490732461" duration="3570000" />
+      <workItem from="1712543471831" duration="3598000" />
+      <workItem from="1712559316873" duration="4636000" />
+      <workItem from="1712626780588" duration="1131000" />
+      <workItem from="1712651395424" duration="1880000" />
+      <workItem from="1712669986467" duration="344000" />
+      <workItem from="1712708716739" duration="10790000" />
+      <workItem from="1712742188529" duration="900000" />
+      <workItem from="1712743098541" duration="6817000" />
+      <workItem from="1712799586932" duration="1676000" />
+      <workItem from="1712804084854" duration="2628000" />
+      <workItem from="1712807307996" duration="221000" />
+      <workItem from="1712810954823" duration="2148000" />
+      <workItem from="1712817735551" duration="644000" />
+      <workItem from="1712818873907" duration="315000" />
+      <workItem from="1712821104396" duration="727000" />
+      <workItem from="1712822778808" duration="4086000" />
+      <workItem from="1712827659889" duration="1323000" />
+      <workItem from="1712843165005" duration="2775000" />
+      <workItem from="1712902164096" duration="4864000" />
+      <workItem from="1712910638196" duration="8290000" />
+      <workItem from="1712974454879" duration="11374000" />
+      <workItem from="1713009509995" duration="6963000" />
+      <workItem from="1713060400546" duration="10602000" />
+      <workItem from="1713090013483" duration="4391000" />
+      <workItem from="1713147238316" duration="4545000" />
+      <workItem from="1713160456342" duration="6662000" />
+      <workItem from="1713167153771" duration="1027000" />
+      <workItem from="1713172178465" duration="7908000" />
+      <workItem from="1713191145130" duration="953000" />
+      <workItem from="1713245167603" duration="15268000" />
+      <workItem from="1713276529626" duration="276000" />
+      <workItem from="1713320837818" duration="1625000" />
+      <workItem from="1713322802742" duration="814000" />
+      <workItem from="1713355137429" duration="5000" />
+      <workItem from="1713583712705" duration="163000" />
+      <workItem from="1713594505064" duration="3049000" />
+      <workItem from="1713612032206" duration="3895000" />
+      <workItem from="1713682738818" duration="4975000" />
+      <workItem from="1713706363680" duration="2000" />
+      <workItem from="1713753130887" duration="11491000" />
+      <workItem from="1713867487014" duration="18917000" />
+      <workItem from="1713966743208" duration="5000" />
+      <workItem from="1714016738703" duration="12000" />
+      <workItem from="1714026938772" duration="7580000" />
+      <workItem from="1714043803409" duration="5000" />
+      <workItem from="1714049373414" duration="532000" />
+      <workItem from="1714050485491" duration="8000" />
+      <workItem from="1714052233305" duration="648000" />
+      <workItem from="1714056404251" duration="436000" />
+      <workItem from="1714097413478" duration="9000" />
+      <workItem from="1714108647394" duration="198000" />
+      <workItem from="1714129341577" duration="3440000" />
+      <workItem from="1714139046764" duration="45000" />
+      <workItem from="1714185021777" duration="1215000" />
+      <workItem from="1714211586029" duration="3575000" />
+      <workItem from="1714220902869" duration="952000" />
+      <workItem from="1714278200037" duration="1166000" />
+      <workItem from="1714292730356" duration="1662000" />
+      <workItem from="1714308945278" duration="1502000" />
+      <workItem from="1714375772975" duration="573000" />
+      <workItem from="1714396917374" duration="30000" />
+      <workItem from="1714402533859" duration="260000" />
+      <workItem from="1714648915370" duration="297000" />
+      <workItem from="1714651942346" duration="1772000" />
+      <workItem from="1714836995484" duration="258000" />
+      <workItem from="1714837387901" duration="146000" />
+      <workItem from="1714893482663" duration="750000" />
+      <workItem from="1714918669669" duration="4000" />
+      <workItem from="1715572090815" duration="53000" />
+      <workItem from="1715572154992" duration="698000" />
+      <workItem from="1715839122629" duration="3168000" />
+      <workItem from="1715854527334" duration="1618000" />
+      <workItem from="1715861829156" duration="151000" />
+      <workItem from="1716035221320" duration="35000" />
+      <workItem from="1716036274358" duration="43000" />
+      <workItem from="1716092792206" duration="20000" />
+      <workItem from="1716361146859" duration="1885000" />
+      <workItem from="1716372988591" duration="4262000" />
+      <workItem from="1716385611449" duration="549000" />
+      <workItem from="1716386229228" duration="761000" />
+      <workItem from="1716387040737" duration="945000" />
+      <workItem from="1716389372193" duration="27000" />
+      <workItem from="1716389479639" duration="69000" />
+      <workItem from="1716389570681" duration="27000" />
+      <workItem from="1716389784381" duration="140000" />
+      <workItem from="1716391522849" duration="2685000" />
+      <workItem from="1716437469988" duration="5128000" />
+      <workItem from="1716450564934" duration="292000" />
+      <workItem from="1716451777317" duration="74000" />
+      <workItem from="1716453048172" duration="410000" />
+      <workItem from="1716557066104" duration="3755000" />
+      <workItem from="1716601358722" duration="767000" />
+      <workItem from="1716692250388" duration="325000" />
+      <workItem from="1716692765087" duration="147000" />
+      <workItem from="1716730011839" duration="392000" />
+      <workItem from="1716777536216" duration="513000" />
+      <workItem from="1716781099755" duration="612000" />
+      <workItem from="1716788072131" duration="880000" />
+      <workItem from="1716796039420" duration="250000" />
+      <workItem from="1716796879078" duration="404000" />
+      <workItem from="1716862330050" duration="839000" />
+      <workItem from="1720923767777" duration="28000" />
+      <workItem from="1723787729629" duration="230000" />
+      <workItem from="1725250589540" duration="9000" />
+      <workItem from="1725345512035" duration="196000" />
+      <workItem from="1725345716620" duration="526000" />
+      <workItem from="1725356258213" duration="310000" />
+      <workItem from="1725364024235" duration="349000" />
+      <workItem from="1725444370420" duration="436000" />
+      <workItem from="1725677140103" duration="554000" />
+      <workItem from="1725681786531" duration="355000" />
+      <workItem from="1725963417764" duration="936000" />
+      <workItem from="1726036662936" duration="525000" />
+      <workItem from="1726109451381" duration="251000" />
+      <workItem from="1726121092105" duration="617000" />
+      <workItem from="1726124047355" duration="190000" />
+      <workItem from="1726142320245" duration="218000" />
+      <workItem from="1726145181817" duration="1084000" />
+      <workItem from="1726207629321" duration="9000" />
+      <workItem from="1726320816563" duration="198000" />
+      <workItem from="1726321022489" duration="1657000" />
+      <workItem from="1726405316549" duration="1490000" />
+      <workItem from="1726560277536" duration="1647000" />
+      <workItem from="1726822707448" duration="346000" />
+      <workItem from="1727335669078" duration="10000" />
+      <workItem from="1728213331140" duration="449000" />
+      <workItem from="1739252870851" duration="14685000" />
+      <workItem from="1739593471067" duration="7140000" />
+      <workItem from="1739694276404" duration="3219000" />
+      <workItem from="1740031964062" duration="2125000" />
+      <workItem from="1740295303086" duration="886000" />
+      <workItem from="1740364285755" duration="1219000" />
+      <workItem from="1740833043786" duration="246000" />
+      <workItem from="1740919976150" duration="178000" />
+      <workItem from="1740999794428" duration="214000" />
+      <workItem from="1741073773496" duration="1335000" />
+      <workItem from="1741158638651" duration="1714000" />
+      <workItem from="1741160668083" duration="2710000" />
+      <workItem from="1741163655797" duration="50000" />
+      <workItem from="1741246181050" duration="744000" />
+      <workItem from="1741267120826" duration="13000" />
+      <workItem from="1741596945472" duration="2324000" />
+      <workItem from="1741599403305" duration="2882000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VgoProject">
+    <integration-enabled>false</integration-enabled>
+    <settings-migrated>true</settings-migrated>
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-method">
+          <url>file://$PROJECT_DIR$/ygs-login/src/main/java/com/atguigu/spzx/login/mapper/SysUserMapper.java</url>
+          <line>7</line>
+          <properties class="com.atguigu.spzx.login.mapper.SysUserMapper" method="selectUserInfoByUserName">
+            <option name="EMULATED" value="true" />
+            <option name="WATCH_EXIT" value="false" />
+          </properties>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>

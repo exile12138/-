@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.atguigu.spzx.file.mapper.FileMapper">
+    <!--定义查询返回对象-->
+    <resultMap id="sysFileMap" type="com.atguigu.spzx.model.entity.system.SysFile" autoMapping="true"></resultMap>
+
+    <update id="renameFile">
+        update sys_file set
+        <if test="name != null and name != ''">
+            name = #{name},
+        </if>
+        status = #{status},
+        update_time = now()
+        where id=#{id}
+    </update>
+
+    <update id="setFile">
+        insert into sys_file (name,url,bucket_name,owner_name,status)
+        values (#{name},#{url},#{bucket_name},#{owner_name},#{status})
+    </update>
+
+    <select id="selectALLFiles" resultType="com.atguigu.spzx.model.entity.system.SysFile">
+        select * from sys_file
+        where bucket_name=#{userName} and is_deleted = 0
+    </select>
+    <select id="selectFile" resultType="com.atguigu.spzx.model.entity.system.SysFile">
+        select * from sys_file
+        <where>
+            <if test="name != null and name != ''">
+                name like CONCAT('%',#{name},'%')
+            </if>
+            and is_deleted = 0
+        </where>
+    </select>
+    <select id="selectsameFile" resultType="com.atguigu.spzx.model.entity.system.SysFile">
+        select * from sys_file
+        where name=#{name}
+    </select>
+    <select id="searchFile" resultType="com.atguigu.spzx.model.entity.system.SysFile">
+        select * from sys_file
+        where file_hash=#{hash}
+    </select>
+    <update id="deleteFile">
+        update sys_file
+        set update_time = now(),
+            is_deleted  = 1
+        where id = #{id}
+    </update>
+</mapper>

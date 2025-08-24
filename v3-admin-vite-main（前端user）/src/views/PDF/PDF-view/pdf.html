@@ -1,0 +1,106 @@
+<script src="https://unpkg.com/vue@3.3.0/dist/vue.global.js"></script>
+<script src="https://unpkg.com/vue-pdf-embed@2.0.0/dist/index.umd.js"></script>
+
+<link rel="stylesheet" href="https://unpkg.com/vue-pdf-embed@2.0.0/dist/style/index.css">
+
+<template id="appTemplate">
+  <div class="app-header">
+    <template v-if="isLoading">
+      Loading...
+    </template>
+
+    <template v-else>
+      <span v-if="showAllPages">
+        {{ pageCount }} page(s)
+      </span>
+
+      <span v-else>
+        <button :disabled="page <= 1" @click="page--">❮</button>
+
+        {{ page }} / {{ pageCount }}
+
+        <button :disabled="page >= pageCount" @click="page++">❯</button>
+      </span>
+
+      <label class="right">
+        <input v-model="showAllPages" type="checkbox">
+
+        Show all pages
+      </label>
+    </template>
+  </div>
+
+  <div class="app-content">
+    <vue-pdf-embed ref="pdfRef" :source="pdfSource" :page="page" @password-requested="handlePasswordRequest" @loaded="handleDocumentLoad" @rendered="handleDocumentRender" />
+  </div>
+</template>
+
+<div id="app"></div>
+<script>
+  window.Vue.createApp({
+  template: document.getElementById('appTemplate').innerHTML,
+  components: {
+    'vue-pdf-embed': window.VuePdfEmbed,
+  },
+  data() {
+    return {
+      isLoading: true,
+      page: null,
+      pageCount: null,
+      pdfSource: 'http://127.0.0.1:9000/admin/南京农业大学本科生毕业论文（设计）撰写规范（试行）.pdf',
+      showAllPages: true,
+    }
+  },
+  watch: {
+    showAllPages() {
+      this.page = this.showAllPages ? null : 1
+    },
+  },
+  methods: {
+    handleDocumentLoad({
+      numPages
+    }) {
+      this.pageCount = numPages
+    },
+    handleDocumentRender() {
+      this.isLoading = false
+    },
+    handlePasswordRequest({
+      callback,
+      isWrongPassword
+    }) {
+      callback(prompt(isWrongPassword ?
+        'Enter password again' :
+        'Enter password'
+      ))
+    },
+  }
+}).mount('#app')
+</script>
+<style>
+    body {
+  margin: 0;
+  padding: 0;
+  background-color: #ccc;
+}
+
+.vue-pdf-embed > div {
+  margin-bottom: 8px;
+  box-shadow: 0 2px 8px 4px rgba(0, 0, 0, 0.1);
+}
+
+.app-header {
+  padding: 16px;
+  box-shadow: 0 2px 8px 4px rgba(0, 0, 0, 0.1);
+  background-color: #555;
+  color: #ddd;
+}
+
+.app-content {
+  padding: 24px 16px;
+}
+
+.right {
+  float: right;
+}
+</style>

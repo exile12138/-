@@ -1,0 +1,53 @@
+server:
+  port: 10086
+spring:
+  application:
+    name: gateway
+  cloud:
+    nacos:
+      discovery:
+        server-addr: 127.0.0.1:8848
+    sentinel:
+      transport:
+        dashboard: localhost:8080
+    gateway:
+      discovery:
+        locator:
+          enabled: true
+#      globalcors:
+#        cors-configurations:
+#          '[/**]':
+#              allowedOriginPatterns: "*"
+#              # 允许请求中携带的头信息
+#              allowedHeaders: "*"
+#              # 运行跨域的请求方式
+#              allowedMethods: "*"
+#              # 跨域检测的有效期,单位s
+#              maxAge: 36000
+      routes:
+        - id: spzx-manager
+          uri: lb://managerservice
+          predicates:
+            - Path=/admin/system/**
+        - id: spzx-file
+          uri: lb://fileservice
+          predicates:
+            - Path=/admin/file/**
+        - id: spzx-index
+          uri: lb://loginservice
+          predicates:
+            - Path=/admin/index/**
+        - id: spzx-menu
+          uri: lb://menuservice
+          predicates:
+            - Path=/admin/menu/**
+        - id: spzx-dept
+          uri: lb://deptservice
+          predicates:
+            - Path=/admin/dept/**
+
+  data:
+    redis:
+      host: 127.0.0.1
+      port: 6379
+

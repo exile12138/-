@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/feign-api/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/feign-api/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/gateway/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/gateway/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/gatway/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/spzx-llogin/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/spzx-llogin/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/ygs-common/common-log/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/ygs-common/common-log/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/ygs-common/common-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/ygs-common/common-service/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/ygs-common/common-util/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/ygs-common/common-util/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/ygs-common/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/ygs-common/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/ygs-dept/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/ygs-file/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/ygs-file/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/ygs-login/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/ygs-login/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/ygs-manager/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/ygs-manager/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/ygs-menu/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/ygs-menu/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/ygs-model/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/ygs-model/src/main/resources" charset="UTF-8" />
+  </component>
+</project>
